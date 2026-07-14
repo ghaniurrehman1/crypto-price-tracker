@@ -84,16 +84,6 @@ function displayCoins(coins) {
 
             </td>
 
-            <td>
-
-                <span class="${changeClass}">
-
-                    ${changeArrow}
-                    ${Number(change).toFixed(2)}%
-
-                </span>
-
-            </td>
 
             <td>
 
