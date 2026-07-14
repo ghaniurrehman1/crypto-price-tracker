@@ -1,0 +1,283 @@
+/* ==========================================
+   LARGE LAPTOPS (1400px)
+========================================== */
+
+@media (max-width:1400px){
+
+    .dashboard{
+        width:96%;
+    }
+
+}
+
+/* ==========================================
+   LAPTOPS (1200px)
+========================================== */
+
+@media (max-width:1200px){
+
+    .navbar{
+        padding:20px 35px;
+    }
+
+    .filters{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ==========================================
+   TABLETS (992px)
+========================================== */
+
+@media (max-width:992px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .dashboard-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .filters{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .actions{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    table{
+        min-width:900px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE & SMALL TABLETS (768px)
+========================================== */
+
+@media (max-width:768px){
+
+    .dashboard{
+        width:95%;
+        margin:20px auto;
+    }
+
+    .dashboard-title{
+        font-size:26px;
+    }
+
+    .dashboard-subtitle{
+        font-size:14px;
+    }
+
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .filters{
+        grid-template-columns:1fr;
+    }
+
+    .filter-card{
+        padding:18px;
+    }
+
+    .actions{
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .actions button{
+        width:100%;
+    }
+
+    .search-container input{
+        font-size:15px;
+        padding:15px;
+    }
+
+    .table-container{
+        overflow-x:auto;
+        -webkit-overflow-scrolling:touch;
+    }
+
+  table{
+
+    width:100%;
+    min-width:750px;
+
+}
+
+}
+
+/* ==========================================
+   PHONES (576px)
+========================================== */
+
+@media (max-width:576px){
+
+    .navbar{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:22px;
+        text-align:center;
+    }
+
+    .refresh-btn{
+        width:100%;
+    }
+
+    .dashboard-title{
+        font-size:22px;
+    }
+
+    .dashboard-subtitle{
+        font-size:13px;
+    }
+
+    .live-status{
+        font-size:13px;
+    }
+
+    .stat-card{
+        padding:18px;
+    }
+
+    .stat-card h2{
+        font-size:24px;
+    }
+
+    .search-container{
+        margin-bottom:20px;
+    }
+
+    .search-container input{
+        font-size:14px;
+    }
+
+    .filter-card label{
+        font-size:14px;
+    }
+
+    .filter-card input,
+    .filter-card select{
+        font-size:14px;
+    }
+
+    th,
+    td{
+        padding:14px;
+        font-size:13px;
+        white-space:nowrap;
+    }
+
+    .coin-info{
+        min-width:180px;
+    }
+
+}
+
+/* ==========================================
+   EXTRA SMALL PHONES (400px)
+========================================== */
+
+@media (max-width:400px){
+
+    .dashboard{
+        width:97%;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+    .dashboard-title{
+        font-size:20px;
+    }
+
+    .dashboard-subtitle{
+        font-size:12px;
+    }
+
+    .stat-card h2{
+        font-size:20px;
+    }
+
+    .refresh-btn{
+        font-size:14px;
+        padding:12px;
+    }
+
+    .search-container input{
+        padding:12px;
+    }
+
+    .filter-card{
+        padding:15px;
+    }
+
+}
+/* ================================
+   MOBILE FIXES
+================================ */
+
+@media (max-width:768px){
+
+    .coin-logo{
+
+        width:34px;
+        height:34px;
+
+    }
+
+    .coin-name{
+
+        font-size:14px;
+
+    }
+
+    .coin-symbol{
+
+        font-size:12px;
+
+    }
+
+    .price,
+    .market-cap{
+
+        font-size:13px;
+
+    }
+
+    .positive,
+    .negative,
+    .rsi-low,
+    .rsi-normal,
+    .rsi-high{
+
+        padding:6px 10px;
+        font-size:12px;
+
+    }
+
+}

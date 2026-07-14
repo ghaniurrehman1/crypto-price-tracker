@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Crypto Price Tracker</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background"></div>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            💰 Crypto Tracker
+
+        </div>
+
+        <button class="refresh-btn">
+
+            Refresh
+
+        </button>
+
+    </header>
+
+    <!-- Dashboard -->
+
+   <main class="dashboard">
+
+    <!-- Dashboard Header -->
+
+    <section class="dashboard-header">
+
+        <div>
+
+            <h1 class="dashboard-title">
+                Crypto Market Dashboard
+            </h1>
+
+            <p class="dashboard-subtitle">
+                Track the Top 100 Cryptocurrencies in Real Time
+            </p>
+
+        </div>
+
+        <div class="live-status">
+
+            <div class="live-dot"></div>
+
+            LIVE
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h3>Total Coins</h3>
+        <h2 id="totalCoins">100</h2>
+    </div>
+
+    <div class="stat-card">
+        <h3>RSI Timeframe</h3>
+        <h2 id="currentTimeframe">1H</h2>
+    </div>
+
+    <div class="stat-card">
+        <h3>Showing</h3>
+        <h2 id="showingCoins">100</h2>
+    </div>
+
+    <div class="stat-card">
+        <h3>Last Updated</h3>
+        <h2 id="lastUpdated">--:--</h2>
+    </div>
+
+</section>
+
+    <h3>RSI Timeframe</h3>
+
+    <h2 id="currentTimeframe">1H</h2>
+
+</div>
+
+<div class="stat-card">
+
+    <h3>Showing</h3>
+
+    <h2 id="showingCoins">100</h2>
+
+</div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>Last Updated</h3>
+
+            <h2 id="lastUpdated">--:--</h2>
+
+        </div>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-container">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search by Coin Name or Symbol..."
+        >
+
+    </section>
+
+    <!-- Filters -->
+
+
+    
+    <section class="filters">
+
+    <!-- RSI Timeframe -->
+
+    <div class="filter-card">
+
+        <label>RSI Timeframe</label>
+
+        <select id="timeframe">
+
+            <option value="5m">5 Minutes</option>
+            <option value="15m">15 Minutes</option>
+            <option value="30m">30 Minutes</option>
+            <option value="1H" selected>1 Hour</option>
+            <option value="1D">1 Day</option>
+
+        </select>
+
+    </div>
+
+    <!-- RSI Filter -->
+
+    <div class="filter-card">
+
+        <label>Minimum RSI</label>
+
+        <input
+            type="number"
+            id="minRSI"
+            min="0"
+            max="100"
+            placeholder="0"
+        >
+
+        <label style="margin-top:18px;">Maximum RSI</label>
+
+        <input
+            type="number"
+            id="maxRSI"
+            min="0"
+            max="100"
+            placeholder="100"
+        >
+
+        <div
+            style="
+                display:flex;
+                gap:10px;
+                margin-top:18px;
+            ">
+
+            <button
+                id="applyFilter"
+                class="refresh-btn"
+                style="flex:1;">
+
+                Apply
+
+            </button>
+
+            <button
+                id="clearFilter"
+                class="refresh-btn"
+                style="flex:1;">
+
+                Clear
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Quick Buttons -->
+
+  <section class="actions">
+
+    <button id="watchlistBtn">
+        ⭐ Watchlist
+    </button>
+
+    <button id="resetBtn">
+        🔄 Reset Filters
+    </button>
+
+</section>
+
+    <!-- Coin Table -->
+
+    <section class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Coin</th>
+
+                    <th>Price</th>
+
+                    <th>Market Cap</th>
+
+                    <th>RSI</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="coinTable">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</main>
+    <script src="js/api.js"></script>
+
+    <script src="js/search.js"></script>
+
+    <script src="js/filters.js"></script>
+
+    <script src="js/rsi.js"></script>
+
+    <script src="js/ui.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
