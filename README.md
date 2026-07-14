@@ -8,6 +8,10 @@ A responsive cryptocurrency dashboard built using **HTML, CSS, and JavaScript** 
 
 ---
 
+## 🌐 Live Demo
+
+https://ghaniurrehman1.github.io/crypto-price-tracker/
+
 ## ✨ Features
 
 - 📈 Top 100 cryptocurrencies
